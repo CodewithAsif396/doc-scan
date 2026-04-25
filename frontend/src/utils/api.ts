@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Change this to your backend IP when running on device
-export const BASE_URL = 'http://10.0.2.2:8000'; // Android emulator → localhost
+export const BASE_URL = 'http://192.168.73.34:8000'; // Linked to local computer IP
 
 const api = axios.create({
   baseURL: BASE_URL,
