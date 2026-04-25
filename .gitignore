@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+web-build/
+android/app/build/
+ios/build/
+.DS_Store
+*.bak
+backup_temp/
+my_temp_native/
+temp_init/
+.env
